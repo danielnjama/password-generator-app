@@ -1,0 +1,1 @@
+from password.wsgi import application

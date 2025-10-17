@@ -1,0 +1,79 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+    <title>Password Generator</title>
+  </head>
+  <body>
+    <!-- <div class="header">
+      <h1>Password Generator</h1>
+    </div> -->
+    <main>
+      <div class="container">
+        <div class="notification" id="notification"></div>
+        <h1>Generate a Strong Password!</h1>
+        <form action="#" method="post">
+          <div class="password-disp">
+            <h3>Strength: OK</h3>
+            <div class="pass-container">
+              <h3 id="pass-content">Password</h3>
+              <input
+                class="copy-password"
+                type="button"
+                value="Copy Password"
+                id="copy-btn"
+              />
+            </div>
+          </div>
+          <div class="password-length">
+            <h4 style="vertical-align: middle">Password Lenth</h4>
+            <input
+              class="password-length-input"
+              min="5"
+              max="15"
+              type="number"
+              value="10"
+              name="length"
+            />
+          </div>
+          <div class="password-options">
+            <div class="uppercase elements">
+              <input type="checkbox" name="uppercase" id="uppercase" />
+              <label for="uppercase">uppercase</label>
+            </div>
+            <div class="lowercase elements">
+              <input type="checkbox" name="lowercase" id="lowercase" />
+              <label for="lowercase">lowercase</label>
+            </div>
+            <div class="numbers elements">
+              <input type="checkbox" name="numbers" id="numbers" />
+              <label for="">numbers</label>
+            </div>
+            <div class="symbols elements">
+              <input type="checkbox" name="symbols" id="symbols" />
+              <label for="symbols">symbols</label>
+            </div>
+          </div>
+          <div class="generate">
+            <input
+              id="generate-password"
+              type="button"
+              value="Generate Password"
+            />
+          </div>
+        </form>
+      </div>
+    </main>
+  </body>
+  <script src="{% static 'js/style.js' %}"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script
+    src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"
+    integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q"
+    crossorigin="anonymous"
+  ></script>
+</html>
